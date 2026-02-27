@@ -1,0 +1,48 @@
+# Project Aegis-Omni — Requirements
+# Install: pip install -r requirements.txt
+
+# ── Core ML ──────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# ── Data Streaming ───────────────────────────
+kafka-python>=2.0.2        # Kafka consumer/producer
+paho-mqtt>=1.6.1           # MQTT for bedside devices
+fhirclient>=4.1.0          # HL7 FHIR client
+
+# ── Federated Learning ───────────────────────
+flwr>=1.7.0                # Flower federated learning framework
+# tensorflow-federated      # Alternative: TFF (uncomment if preferred)
+
+# ── Explainability ───────────────────────────
+shap>=0.44.0               # SHAP values
+captum>=0.7.0              # PyTorch attribution (gradient saliency)
+
+# ── Drift Detection ──────────────────────────
+river>=0.21.0              # Online learning & drift detection
+evidently>=0.4.0           # Data & model monitoring
+
+# ── API & Networking ─────────────────────────
+requests>=2.31.0           # Featherless AI HTTP client
+httpx>=0.25.0              # Async HTTP (optional)
+tenacity>=8.2.0            # Retry logic
+
+# ── Database / Storage ───────────────────────
+sqlalchemy>=2.0.0          # Patient event store
+redis>=5.0.0               # Fast in-memory state cache
+psycopg2-binary>=2.9.0     # PostgreSQL (patient history)
+
+# ── Monitoring & Logging ─────────────────────
+prometheus-client>=0.18.0  # Metrics export
+structlog>=23.2.0          # Structured logging
+
+# ── Testing ──────────────────────────────────
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# ── Dev tools ────────────────────────────────
+black>=23.0.0
+mypy>=1.5.0
